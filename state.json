@@ -3,6 +3,66 @@
     "2026-12-20": {
       "fail_streak": 0,
       "notified": {
+        "anaheim-ducks@edmonton-oilers": {
+          "anaheim-ducks": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "lukas-dostal",
+            "name": "Lukas Dostal"
+          },
+          "edmonton-oilers": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "devon-levi",
+            "name": "Devon Levi"
+          }
+        },
+        "dallas-stars@winnipeg-jets": {
+          "dallas-stars": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "casey-desmith",
+            "name": "Casey DeSmith"
+          },
+          "winnipeg-jets": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "stuart-skinner",
+            "name": "Stuart Skinner"
+          }
+        },
+        "los-angeles-kings@buffalo-sabres": {
+          "buffalo-sabres": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "ukko-pekka-luukkonen",
+            "name": "Ukko-Pekka Luukkonen"
+          },
+          "los-angeles-kings": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "carter-george",
+            "name": "Carter George"
+          }
+        },
+        "nashville-predators@new-jersey-devils": {
+          "nashville-predators": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "justus-annunen",
+            "name": "Justus Annunen"
+          },
+          "new-jersey-devils": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "connor-hellebuyck",
+            "name": "Connor Hellebuyck"
+          }
+        },
+        "new-york-rangers@new-york-islanders": {
+          "new-york-islanders": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "ilya-sorokin",
+            "name": "Ilya Sorokin"
+          },
+          "new-york-rangers": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "dylan-garand",
+            "name": "Dylan Garand"
+          }
+        },
         "ottawa-senators@chicago-blackhawks": {
           "chicago-blackhawks": {
             "at": "2026-12-20T12:15:04+00:00",
@@ -13,6 +73,42 @@
             "at": "2026-12-20T12:15:03+00:00",
             "goalie": "linus-ullmark",
             "name": "Linus Ullmark"
+          }
+        },
+        "philadelphia-flyers@boston-bruins": {
+          "boston-bruins": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "jeremy-swayman",
+            "name": "Jeremy Swayman"
+          },
+          "philadelphia-flyers": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "aleksei-kolosov",
+            "name": "Aleksei Kolosov"
+          }
+        },
+        "seattle-kraken@colorado-avalanche": {
+          "colorado-avalanche": {
+            "at": "2026-12-21T13:18:28+00:00",
+            "goalie": "ilya-nabokov",
+            "name": "Ilya Nabokov"
+          },
+          "seattle-kraken": {
+            "at": "2026-12-21T13:18:28+00:00",
+            "goalie": "philipp-grubauer",
+            "name": "Philipp Grubauer"
+          }
+        },
+        "tampa-bay-lightning@detroit-red-wings": {
+          "detroit-red-wings": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "michal-postava",
+            "name": "Michal Postava"
+          },
+          "tampa-bay-lightning": {
+            "at": "2026-12-21T13:18:27+00:00",
+            "goalie": "mads-sogaard",
+            "name": "Mads Sogaard"
           }
         }
       },
