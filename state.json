@@ -1,0 +1,23 @@
+{
+  "days": {
+    "2026-12-20": {
+      "fail_streak": 0,
+      "notified": {
+        "ottawa-senators@chicago-blackhawks": {
+          "chicago-blackhawks": {
+            "at": "2026-12-20T12:15:04+00:00",
+            "goalie": "drew-commesso",
+            "name": "Drew Commesso"
+          },
+          "ottawa-senators": {
+            "at": "2026-12-20T12:15:03+00:00",
+            "goalie": "linus-ullmark",
+            "name": "Linus Ullmark"
+          }
+        }
+      },
+      "warnings": []
+    }
+  },
+  "version": 1
+}

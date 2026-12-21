@@ -1,0 +1,74 @@
+name: NHL goalie watch
+
+on:
+  schedule:
+    # Okno 14:00–03:59 UTC = cca 15:00–04:59 SEČ / 16:00–05:59 SELČ.
+    # Pokrývá ranní potvrzení u matiné (12:30 ET) i poslední západní zápasy (22:30 ET)
+    # v EST i EDT. Liché minuty = mimo špičku :00, kdy GitHub runy zpožďuje/zahazuje.
+    - cron: "7,22,37,52 14-23 * * *"
+    - cron: "7,22,37,52 0-3 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (nic neposílat, neukládat stav)"
+        type: boolean
+        default: true
+      date:
+        description: "Herní den YYYY-MM-DD (prázdné = dnešek v ET)"
+        type: string
+        required: false
+      force:
+        description: "Ignorovat časové okno"
+        type: boolean
+        default: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: goalie-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Run watcher
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          IN_DRY: ${{ inputs.dry_run }}
+          IN_DATE: ${{ inputs.date }}
+          IN_FORCE: ${{ inputs.force }}
+        run: |
+          ARGS=()
+          [ "$IN_DRY" = "true" ] && ARGS+=(--dry-run)
+          [ "$IN_FORCE" = "true" ] && ARGS+=(--force)
+          [ -n "$IN_DATE" ] && ARGS+=(--date "$IN_DATE")
+          python goalie_watch.py "${ARGS[@]}"
+
+      - name: Commit state
+        if: always() && !inputs.dry_run
+        run: |
+          if git diff --quiet -- state.json; then
+            echo "state beze změny"; exit 0
+          fi
+          git config user.name "goalie-watch-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git commit -m "state: $(date -u +%FT%TZ) [skip ci]"
+          for i in 1 2 3; do
+            git pull --rebase --autostash -q && git push -q && exit 0
+            sleep $((i * 5))
+          done
+          echo "::error::push state.json selhal"; exit 1
