@@ -2,11 +2,9 @@ name: NHL goalie watch
 
 on:
   schedule:
-    # Okno 14:00–03:59 UTC = cca 15:00–04:59 SEČ / 16:00–05:59 SELČ.
-    # Pokrývá ranní potvrzení u matiné (12:30 ET) i poslední západní zápasy (22:30 ET)
-    # v EST i EDT. Liché minuty = mimo špičku :00, kdy GitHub runy zpožďuje/zahazuje.
-    - cron: "7,22,37,52 14-23 * * *"
-    - cron: "7,22,37,52 0-3 * * *"
+    # Kazdych 5 min (minimum GitHubu), cely den UTC. Skript sam preskoci hodiny bez zapasu.
+  # Minuty 2,7,...,57 = mimo spicku :00, kdy GitHub runy zpozduje nebo zahodi.
+  - cron: "2-59/5 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
