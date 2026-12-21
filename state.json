@@ -113,6 +113,43 @@
         }
       },
       "warnings": []
+    },
+    "2026-12-21": {
+      "fail_streak": 0,
+      "notified": {
+        "columbus-blue-jackets@philadelphia-flyers": {
+          "columbus-blue-jackets": {
+            "at": "2026-12-21T17:42:25+00:00",
+            "goalie": "cam-talbot",
+            "name": "Cam Talbot"
+          }
+        },
+        "st-louis-blues@florida-panthers": {
+          "florida-panthers": {
+            "at": "2026-12-21T17:42:25+00:00",
+            "goalie": "jacob-markstrom",
+            "name": "Jacob Markstrom"
+          },
+          "st-louis-blues": {
+            "at": "2026-12-21T17:42:25+00:00",
+            "goalie": "jordan-binnington",
+            "name": "Jordan Binnington"
+          }
+        },
+        "washington-capitals@toronto-maple-leafs": {
+          "toronto-maple-leafs": {
+            "at": "2026-12-21T17:42:24+00:00",
+            "goalie": "sergei-bobrovsky",
+            "name": "Sergei Bobrovsky"
+          },
+          "washington-capitals": {
+            "at": "2026-12-21T17:42:24+00:00",
+            "goalie": "logan-thompson",
+            "name": "Logan Thompson"
+          }
+        }
+      },
+      "warnings": []
     }
   },
   "version": 1
