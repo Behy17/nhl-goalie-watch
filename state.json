@@ -117,11 +117,23 @@
     "2026-12-21": {
       "fail_streak": 0,
       "notified": {
+        "carolina-hurricanes@vegas-golden-knights": {
+          "vegas-golden-knights": {
+            "at": "2026-12-21T23:49:19+00:00",
+            "goalie": "adin-hill",
+            "name": "Adin Hill"
+          }
+        },
         "columbus-blue-jackets@philadelphia-flyers": {
           "columbus-blue-jackets": {
             "at": "2026-12-21T17:42:25+00:00",
             "goalie": "cam-talbot",
             "name": "Cam Talbot"
+          },
+          "philadelphia-flyers": {
+            "at": "2026-12-21T23:49:19+00:00",
+            "goalie": "joseph-woll",
+            "name": "Joseph Woll"
           }
         },
         "st-louis-blues@florida-panthers": {
@@ -134,6 +146,13 @@
             "at": "2026-12-21T17:42:25+00:00",
             "goalie": "jordan-binnington",
             "name": "Jordan Binnington"
+          }
+        },
+        "utah-mammoth@vancouver-canucks": {
+          "vancouver-canucks": {
+            "at": "2026-12-21T23:49:19+00:00",
+            "goalie": "leevi-merilainen",
+            "name": "Leevi Merilainen"
           }
         },
         "washington-capitals@toronto-maple-leafs": {
