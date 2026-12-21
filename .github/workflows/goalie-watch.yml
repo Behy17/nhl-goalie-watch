@@ -4,7 +4,7 @@ on:
   schedule:
     # Kazdych 5 min (minimum GitHubu), cely den UTC. Skript sam preskoci hodiny bez zapasu.
   # Minuty 2,7,...,57 = mimo spicku :00, kdy GitHub runy zpozduje nebo zahodi.
-  - cron: "2-59/5 * * * *"
+    - cron: "3,8,13,18,23,28,33,38,43,48,53,58 * * * *"
   workflow_dispatch:
     inputs:
       dry_run:
