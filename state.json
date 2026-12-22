@@ -174,6 +174,11 @@
       "fail_streak": 0,
       "notified": {
         "boston-bruins@new-york-islanders": {
+          "boston-bruins": {
+            "at": "2026-12-22T23:20:43+00:00",
+            "goalie": "jeremy-swayman",
+            "name": "Jeremy Swayman"
+          },
           "new-york-islanders": {
             "at": "2026-12-22T18:21:30+00:00",
             "goalie": "semyon-varlamov",
@@ -212,6 +217,11 @@
           }
         },
         "montreal-canadiens@columbus-blue-jackets": {
+          "columbus-blue-jackets": {
+            "at": "2026-12-22T23:20:43+00:00",
+            "goalie": "jet-greaves",
+            "name": "Jet Greaves"
+          },
           "montreal-canadiens": {
             "at": "2026-12-22T18:21:29+00:00",
             "goalie": "jacob-fowler",
@@ -228,6 +238,13 @@
             "at": "2026-12-22T18:21:29+00:00",
             "goalie": "joonas-korpisalo",
             "name": "Joonas Korpisalo"
+          }
+        },
+        "san-jose-sharks@seattle-kraken": {
+          "san-jose-sharks": {
+            "at": "2026-12-22T23:20:43+00:00",
+            "goalie": "alex-nedeljkovic",
+            "name": "Alex Nedeljkovic"
           }
         },
         "st-louis-blues@tampa-bay-lightning": {
@@ -247,6 +264,13 @@
             "at": "2026-12-22T18:21:30+00:00",
             "goalie": "michal-postava",
             "name": "Michal Postava"
+          }
+        },
+        "vegas-golden-knights@anaheim-ducks": {
+          "anaheim-ducks": {
+            "at": "2026-12-22T23:20:43+00:00",
+            "goalie": "ville-husso",
+            "name": "Ville Husso"
           }
         },
         "winnipeg-jets@nashville-predators": {
