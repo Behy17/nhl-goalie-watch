@@ -292,6 +292,11 @@
       "fail_streak": 0,
       "notified": {},
       "warnings": []
+    },
+    "2026-12-25": {
+      "fail_streak": 0,
+      "notified": {},
+      "warnings": []
     }
   },
   "version": 1
